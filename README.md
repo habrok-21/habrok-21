@@ -30,14 +30,14 @@
 ## Projects
 
 <!-- PROJECTS:START -->
-<a href="https://github.com/habrok-21/aegisvault-aws-security"><img src="./assets/projects/aegisvault.svg" width="32%" alt="AegisVault AWS Security"/></a>
-<a href="https://github.com/habrok-21/LLM-Shield"><img src="./assets/projects/llm-shield.svg" width="32%" alt="LLM Shield"/></a>
-<a href="https://github.com/habrok-21/RapidResponse-SOAR-EDR-Incident-Response-Automation-Workflow"><img src="./assets/projects/rapid-response.svg" width="32%" alt="Rapid Response SOAR/EDR"/></a>
-<a href="https://github.com/habrok-21/ShadowAudit"><img src="./assets/projects/shadow-audit.svg" width="32%" alt="ShadowAudit Browser Security"/></a>
-<a href="https://github.com/habrok-21/TriGuard"><img src="./assets/projects/triguard.svg" width="32%" alt="TriGuard Zero Trust IAM"/></a>
-<a href="https://github.com/habrok-21/Endpoint-Detection-Response-EDR-Simulation-Attack-Ingestion-Lab"><img src="./assets/projects/edr-lab.svg" width="32%" alt="EDR Simulation & Attack Lab"/></a>
+<a href="https://github.com/habrok-21/aegisvault-aws-security"><img src="./assets/projects/aegisvault.svg" width="32%" alt="aegisvault-aws-security"/></a>
+<a href="https://github.com/habrok-21/LLM-Shield"><img src="./assets/projects/llm-shield.svg" width="32%" alt="LLM-Shield"/></a>
+<a href="https://github.com/habrok-21/RapidResponse-SOAR-EDR-Incident-Response-Automation-Workflow"><img src="./assets/projects/rapid-response.svg" width="32%" alt="RapidResponse-SOAR-EDR-Incident-Response-Automation-Workflow"/></a>
+<a href="https://github.com/habrok-21/ShadowAudit"><img src="./assets/projects/shadow-audit.svg" width="32%" alt="ShadowAudit"/></a>
+<a href="https://github.com/habrok-21/TriGuard"><img src="./assets/projects/triguard.svg" width="32%" alt="TriGuard"/></a>
+<a href="https://github.com/habrok-21/Endpoint-Detection-Response-EDR-Simulation-Attack-Ingestion-Lab"><img src="./assets/projects/edr-lab.svg" width="32%" alt="Endpoint-Detection-Response-EDR-Simulation-Attack-Ingestion-Lab"/></a>
 
-<sub>Click a project card to open it. <a href="https://github.com/habrok-21?tab=repositories">See all 14 repos →</a></sub>
+<sub>Click a project card to open it. <a href="https://github.com/habrok-21?tab=repositories">See all 12 repos →</a></sub>
 <!-- PROJECTS:END -->
 
 <br/><br/>
