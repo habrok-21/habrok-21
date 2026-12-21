@@ -69,23 +69,6 @@
 
 <br/><br/>
 
-<details>
-<summary><b>How this profile is made</b></summary>
-<br/>
-
-Everything above is a pure animated SVG using CSS keyframes, SVG filters, and embedded assets so it renders cleanly inside GitHub's image sandbox with zero JavaScript.
-
-| Piece | Technique |
-|---|---|
-| Hero banner | Animated character frames + 3-slide CSS intro with progress bar |
-| About me & Status | High-res animated portrait frames + live typing IAM/SOAR code & pipeline |
-| SOC lab scene | 16-frame animated lab scene with SVG sharpen & color-pop filter |
-| ASCII terminal | 12 live video frames converted to coloured ASCII `<tspan>` characters |
-| Skills & Projects | Architectural dark cards with per-project animated cyber icons |
-| Auto-sync | GitHub Actions sync pinned repos, repo count, 3D city & cyber snake |
-
-</details>
-
 <sub>Built with &lt;/&gt;, security engineering, and automation.</sub>
 
 </div>
