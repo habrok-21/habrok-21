@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 336" width="320" height="336">
+  <defs>
+    <clipPath id="cClip"><rect x="2" y="2" width="316" height="332" rx="14"/></clipPath>
+    <linearGradient id="cBeam" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: "Calibri", "Carlito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+      .mono { font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes orbitSpinA { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      @keyframes orbitSpinB { 0% { transform: rotate(360deg); } 100% { transform: rotate(0deg); } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      @keyframes pulseG { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
+      @keyframes dashFlow { 0% { stroke-dashoffset: 32; } 100% { stroke-dashoffset: 0; } }
+      @keyframes scanMove { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(44px); } }
+      @keyframes cSweep { 0% { transform: translate(-180px, -80px); } 100% { transform: translate(440px, 80px); } }
+      .orbA { animation: orbitSpinA 12s linear infinite; }
+      .orbB { animation: orbitSpinB 16s linear infinite; }
+      .float3d { animation: floatY 3.6s ease-in-out 0.75s infinite; }
+      .pulse { animation: pulseG 2s ease-in-out 0.60s infinite; }
+      .dash { stroke-dasharray: 6 5; animation: dashFlow 1.4s linear infinite; }
+      .scanY { animation: scanMove 2.8s ease-in-out infinite; }
+      .beam { animation: cSweep 5.8s ease-in-out 1.20s infinite; }
+    </style>
+  </defs>
+  <g clip-path="url(#cClip)">
+    <rect x="2" y="2" width="316" height="332" rx="14" fill="#06070c" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1.3"/>
+    <rect x="2" y="2" width="316" height="3" fill="#38bdf8"/>
+
+    <!-- Colored Top Header -->
+    <text x="20" y="34" fill="#38bdf8" font-size="18" font-weight="800" class="sans">EDR Attack Lab</text>
+    <text x="300" y="33" text-anchor="end" fill="#38bdf8" font-size="10" font-weight="700" letter-spacing="1" class="mono">SOC 2-1</text>
+    <text x="20" y="56" fill="#cbd5e1" font-size="11.5" class="sans">Defensive logging pipeline, attack &amp;</text>
+    <text x="20" y="72" fill="#94a3b8" font-size="11.5" class="sans">simulation SIEM forensics.</text>
+
+    <!-- Unique Colored Animated Icon -->
+    <g opacity="0.45">
+      <line x1="20" y1="98" x2="300" y2="286" stroke="#1e2438" stroke-width="1"/>
+      <line x1="300" y1="98" x2="20" y2="286" stroke="#1e2438" stroke-width="1"/>
+    </g>
+        <g transform="translate(160, 192)">
+          <g class="float3d">
+            <rect x="-34" y="-32" width="68" height="16" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+            <circle cx="-22" cy="-24" r="2.5" fill="#38bdf8" class="pulse"/>
+            <rect x="-34" y="-10" width="68" height="16" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+            <circle cx="-22" cy="-2" r="2.5" fill="#34d399" class="pulse"/>
+            <rect x="-34" y="12" width="68" height="16" rx="4" fill="#0f172a" stroke="#38bdf8" stroke-width="1.4"/>
+            <circle cx="-22" cy="20" r="2.5" fill="#38bdf8" class="pulse"/>
+          </g>
+          <path d="M -58 38 L -20 38 L -10 26 L 0 46 L 10 32 L 20 38 L 58 38" fill="none" stroke="#38bdf8" stroke-width="1.8" class="dash"/>
+        </g>
+
+    <!-- Colored CTA + Tech Stack -->
+    <rect x="20" y="288" width="116" height="28" rx="6" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="78" y="306" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700" class="sans">Explore Lab →</text>
+    <text x="300" y="306" text-anchor="end" fill="#94a3b8" font-size="10" font-weight="600" class="mono">Sysmon · SIEM</text>
+
+    <rect class="beam" x="0" y="-60" width="80" height="440" fill="url(#cBeam)" transform="rotate(22 160 168)"/>
+  </g>
+</svg>
